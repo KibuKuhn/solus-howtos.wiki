@@ -7,7 +7,7 @@
 * Unzip _data_ tarball into _data_
 * You get folder _usr_ 
 * Merge _usr_ into _/usr_
-* `rsync -abviuzP src/ dest/`
+* `rsync -abviuzP src/ /usr/`
 * Delete the installation folder 
 * You now have a starter in your menu
 
