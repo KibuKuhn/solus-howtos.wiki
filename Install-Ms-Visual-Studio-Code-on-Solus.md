@@ -3,7 +3,7 @@
 * Unzip the deb into some folder
 * You get
 * _control.tar.gz_, _data.tar.gz_
-* Create a folder data
+* Create a folder _data_
 * Unzip _data_ tarball into _data_
 * You get folder _usr_ 
 * Merge _usr_ into _/usr_
