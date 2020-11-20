@@ -4,7 +4,7 @@
 * You get
 * _control.tar.gz_, _data.tar.gz_
 * Create a folder data
-* Unzip data tarball into data
+* Unzip _data_ tarball into _data_
 * You get folder _usr_ 
 * Merge _usr_ into _/usr_
 * `rsync -abviuzP src/ dest/`
